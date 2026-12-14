@@ -1,0 +1,24 @@
+# Binaries and build artifacts
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+song-setu
+
+# Test and coverage outputs
+*.test
+*.out
+coverage.txt
+
+# Environment and secrets
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
